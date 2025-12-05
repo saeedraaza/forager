@@ -5,11 +5,10 @@ A web-scale search engine API that handles billions of crawls and queries.
 ## Tech Stack
 
 - **API**: FastAPI + Python 3.11
-- **Search**: Elasticsearch
+- **Search**: OpenSearch (reverse index)
 - **Queue**: Celery + Redis
 - **Database**: PostgreSQL
 - **Cache**: Redis
-- **Monitoring**: Datadog
 
 ## Quick Start
 
@@ -23,7 +22,7 @@ pip install -r requirements.txt
 uvicorn app.main:app --reload
 
 # Run worker (separate terminal)
-celery -A app.worker worker --loglevel=info
+celery -A app.tasks.worker worker --loglevel=info
 ```
 
 ## API Endpoints
@@ -31,7 +30,7 @@ celery -A app.worker worker --loglevel=info
 | Method | Endpoint | Description |
 |--------|----------|-------------|
 | POST | `/api/v1/search` | Search indexed pages |
-| POST | `/api/v1/crawl/request` | Request page re-crawl |
+| POST | `/api/v1/crawl/request` | Request page re-crawl (1-hour SLA) |
 | GET | `/api/v1/crawl/status/{job_id}` | Check crawl job status |
 | GET | `/health` | Health check |
 
@@ -39,8 +38,13 @@ celery -A app.worker worker --loglevel=info
 
 - **Query cache**: Search results cached in Redis (TTL: 5 min)
 - **Rate limiting**: Token bucket via Redis (100 req/min per API key)
-- **Hot pages**: Frequently searched pages cached in memory
 
 ## Environment Variables
 
 Copy `.env.example` to `.env` and fill in your values.
+
+## Documentation
+
+- [System Architecture](docs/ARCHITECTURE-DOC.md)
+- [API Specification](docs/API_SPEC.md)
+- [AI Usage](docs/AI_USAGE.md)

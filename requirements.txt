@@ -11,8 +11,8 @@ httpx==0.25.2
 celery==5.3.4
 redis==5.0.1
 
-# Search Engine
-elasticsearch==8.11.0
+# Search Engine (OpenSearch)
+opensearch-py==2.4.2
 
 # Database
 sqlalchemy==2.0.23
@@ -31,7 +31,3 @@ python-dateutil==2.8.2
 pytest==7.4.3
 pytest-asyncio==0.21.1
 pytest-cov==4.1.0
-
-# Monitoring
-ddtrace==2.3.0
-

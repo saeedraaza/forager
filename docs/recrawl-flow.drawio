@@ -1,0 +1,192 @@
+<mxfile host="drawio-plugin" modified="2025-12-05T00:46:49.664Z" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36" version="22.1.22" etag="BXHC_a63mcsQDqau8WZn" type="embed">
+  <diagram name="Re-crawl Request Flow" id="recrawl-flow">
+    <mxGraphModel dx="708" dy="358" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1300" pageHeight="700" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="Re-crawl Request Flow (1-Hour SLA)" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=18;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="450" y="20" width="300" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="client-header" value="Client" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="50" y="70" width="80" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="api-header" value="API Server" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="190" y="70" width="80" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="db-header" value="PostgreSQL" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="330" y="70" width="80" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="redis-header" value="Redis/Celery" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="470" y="70" width="80" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="crawler-header" value="Crawler" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="610" y="70" width="80" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="indexer-header" value="Indexer" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="750" y="70" width="80" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="os-header" value="OpenSearch" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontStyle=1" parent="1" vertex="1">
+          <mxGeometry x="890" y="70" width="80" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="client-line" value="" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=1;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="90" y="110" as="sourcePoint" />
+            <mxPoint x="90" y="620" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="api-line" value="" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=1;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="230" y="110" as="sourcePoint" />
+            <mxPoint x="230" y="620" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="db-line" value="" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=1;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="370" y="110" as="sourcePoint" />
+            <mxPoint x="370" y="620" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="redis-line" value="" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=1;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="510" y="110" as="sourcePoint" />
+            <mxPoint x="510" y="620" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="crawler-line" value="" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=1;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="650" y="110" as="sourcePoint" />
+            <mxPoint x="650" y="620" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="indexer-line" value="" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=1;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="790" y="110" as="sourcePoint" />
+            <mxPoint x="790" y="620" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="os-line" value="" style="endArrow=none;dashed=1;html=1;dashPattern=1 3;strokeWidth=1;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="930" y="110" as="sourcePoint" />
+            <mxPoint x="930" y="620" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="phase1-box" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e6f2ff;strokeColor=#6c8ebf;dashed=1" parent="1" vertex="1">
+          <mxGeometry x="70" y="130" width="470" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="phase1-label" value="PHASE 1: Submit Request (Sync)" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1;fontSize=10" parent="1" vertex="1">
+          <mxGeometry x="75" y="135" width="180" height="15" as="geometry" />
+        </mxCell>
+        <mxCell id="arrow1" value="1. POST /api/v1/crawl/request" style="endArrow=block;html=1;rounded=0;strokeWidth=2;endFill=1;fontSize=9" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="90" y="160" as="sourcePoint" />
+            <mxPoint x="230" y="160" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="arrow2" value="2. Create job (status: pending)" style="endArrow=block;html=1;rounded=0;strokeWidth=1;endFill=1;fontSize=9" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="230" y="180" as="sourcePoint" />
+            <mxPoint x="370" y="180" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="arrow3" value="3. Queue priority task" style="endArrow=block;html=1;rounded=0;strokeWidth=1;endFill=1;fontSize=9" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="230" y="200" as="sourcePoint" />
+            <mxPoint x="510" y="200" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="arrow4" value="4. Return job_id" style="endArrow=block;html=1;rounded=0;strokeWidth=2;endFill=1;dashed=1;fontSize=9" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="230" y="220" as="sourcePoint" />
+            <mxPoint x="90" y="220" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="phase2-box" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2e6;strokeColor=#d79b00;dashed=1" parent="1" vertex="1">
+          <mxGeometry x="490" y="250" width="460" height="180" as="geometry" />
+        </mxCell>
+        <mxCell id="phase2-label" value="PHASE 2: Async Processing (within 1-hour SLA)" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1;fontSize=10;fontColor=#b85450" parent="1" vertex="1">
+          <mxGeometry x="495" y="255" width="250" height="15" as="geometry" />
+        </mxCell>
+        <mxCell id="arrow5" value="5. Dequeue task" style="endArrow=block;html=1;rounded=0;strokeWidth=1;endFill=1;fontSize=9" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="510" y="285" as="sourcePoint" />
+            <mxPoint x="650" y="285" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="arrow6-self" value="6. Fetch page + extract text" style="endArrow=block;html=1;rounded=0;strokeWidth=1;endFill=1;fontSize=9;curved=1;" parent="1" edge="1">
+          <mxGeometry x="0.6577" y="-17" width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="650" y="305" as="sourcePoint" />
+            <mxPoint x="700" y="305" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="670" y="280" />
+            </Array>
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="arrow7" value="7. Update status: crawled" style="endArrow=block;html=1;rounded=0;strokeWidth=1;endFill=1;fontSize=9" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="650" y="340" as="sourcePoint" />
+            <mxPoint x="370" y="340" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="arrow8" value="8. Queue index task" style="endArrow=block;html=1;rounded=0;strokeWidth=1;endFill=1;fontSize=9" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="650" y="360" as="sourcePoint" />
+            <mxPoint x="510" y="360" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="arrow9" value="9. Dequeue task" style="endArrow=block;html=1;rounded=0;strokeWidth=1;endFill=1;fontSize=9" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="510" y="380" as="sourcePoint" />
+            <mxPoint x="790" y="380" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="arrow10" value="10. Tokenize content" style="endArrow=block;html=1;rounded=0;strokeWidth=1;endFill=1;fontSize=9;curved=1;" parent="1" edge="1">
+          <mxGeometry x="-0.7583" y="-19" width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="790" y="395" as="sourcePoint" />
+            <mxPoint x="840" y="395" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="810" y="370" />
+            </Array>
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="arrow11" value="11. Update index" style="endArrow=block;html=1;rounded=0;strokeWidth=1;endFill=1;fontSize=9" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="790" y="420" as="sourcePoint" />
+            <mxPoint x="930" y="420" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="phase3-box" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e6ffe6;strokeColor=#82b366;dashed=1" parent="1" vertex="1">
+          <mxGeometry x="70" y="450" width="760" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="phase3-label" value="PHASE 3: Status Check (Client Polling)" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontStyle=1;fontSize=10" parent="1" vertex="1">
+          <mxGeometry x="75" y="455" width="200" height="15" as="geometry" />
+        </mxCell>
+        <mxCell id="arrow12" value="12. Update status: completed" style="endArrow=block;html=1;rounded=0;strokeWidth=1;endFill=1;fontSize=9" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="790" y="480" as="sourcePoint" />
+            <mxPoint x="370" y="480" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="arrow13" value="13. GET /api/v1/crawl/status/{job_id}" style="endArrow=block;html=1;rounded=0;strokeWidth=2;endFill=1;fontSize=9" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="90" y="510" as="sourcePoint" />
+            <mxPoint x="230" y="510" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="arrow14" value="14. Get job status" style="endArrow=block;html=1;rounded=0;strokeWidth=1;endFill=1;fontSize=9" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="230" y="525" as="sourcePoint" />
+            <mxPoint x="370" y="525" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="arrow15" value="15. status: completed" style="endArrow=block;html=1;rounded=0;strokeWidth=2;endFill=1;dashed=1;fontSize=9" parent="1" edge="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="230" y="540" as="sourcePoint" />
+            <mxPoint x="90" y="540" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
