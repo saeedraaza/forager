@@ -205,3 +205,4 @@ A web-scale search engine designed to handle:
 4. **Celery priority queues**: Re-crawl requests get high priority to meet 1-hour SLA without affecting bulk crawls.
 
 5. **PostgreSQL for job state**: ACID guarantees for job status, simple queries, reliable.
+

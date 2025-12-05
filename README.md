@@ -45,6 +45,6 @@ Copy `.env.example` to `.env` and fill in your values.
 
 ## Documentation
 
-- [System Architecture](docs/ARCHITECTURE-DOC.md)
+- [System Architecture](docs/ARCHITECTURE.md)
 - [API Specification](docs/API_SPEC.md)
 - [AI Usage](docs/AI_USAGE.md)
