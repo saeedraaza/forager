@@ -3,6 +3,8 @@
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
+from app.api.routes import router as api_router
+
 app = FastAPI(
     title="Scalable Search Engine API",
     description="Web-scale search engine for crawling and querying billions of pages",
@@ -11,6 +13,7 @@ app = FastAPI(
     redoc_url="/redoc",
 )
 
+# CORS middleware
 app.add_middleware(
     CORSMiddleware,
     allow_origins=["*"],
@@ -19,9 +22,5 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
-
-@app.get("/health", tags=["Health"])
-async def health_check():
-    """Health check endpoint for load balancers."""
-    return {"status": "healthy", "service": "search-engine-api"}
-
+# Include API routes with /api/v1 prefix
+app.include_router(api_router, prefix="/api/v1")
