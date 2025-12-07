@@ -18,6 +18,7 @@ from app.schemas.crawl import (
     CrawlJobResponse,
     CrawlStatusResponse,
     CrawlResult,
+    CrawlPriority,
     JobStatus,
 )
 
@@ -38,6 +39,6 @@ __all__ = [
     "CrawlJobResponse",
     "CrawlStatusResponse",
     "CrawlResult",
+    "CrawlPriority",
     "JobStatus",
 ]
-

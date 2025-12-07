@@ -23,3 +23,10 @@ def auth_headers(api_key):
     """Return headers with API key for authenticated requests."""
     return {"X-API-Key": api_key}
 
+
+# Fix pytest-asyncio warning
+def pytest_configure(config):
+    """Configure pytest-asyncio."""
+    config.addinivalue_line(
+        "markers", "asyncio: mark test as async"
+    )

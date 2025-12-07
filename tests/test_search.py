@@ -13,7 +13,7 @@ class TestSearchEndpoint:
             json={"query": "test"},
         )
         
-        assert response.status_code == 422  # Missing header
+        assert response.status_code == 400  # Custom error handler returns 400
 
     def test_search_with_valid_query(self, client, auth_headers):
         """Search with valid query should return results."""
@@ -59,7 +59,7 @@ class TestSearchEndpoint:
         assert "cache_hit" in data["meta"]
 
     def test_search_empty_query_fails(self, client, auth_headers):
-        """Empty query should return 400."""
+        """Empty query should return 400 (validation error)."""
         response = client.post(
             "/api/v1/search",
             headers=auth_headers,
@@ -83,4 +83,3 @@ class TestSearchEndpoint:
         )
         
         assert response.status_code == 200
-
